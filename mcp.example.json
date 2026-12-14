@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "smart-cleaner": {
+      "command": "C:\\Users\\me\\smart-cleaner-mcp\\venv\\Scripts\\python.exe",
+      "args": ["-m", "smart_cleaner"],
+      "env": {
+        "CLEANER_ALLOWED_ROOTS": "C:\\Users\\me\\Downloads;C:\\Users\\me\\Documents",
+        "CLEANER_QUARANTINE_DIR": "C:\\Users\\me\\.smart_cleaner\\pending_deletion"
+      }
+    }
+  }
+}

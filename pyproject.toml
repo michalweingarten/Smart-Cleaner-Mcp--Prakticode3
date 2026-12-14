@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "smart-cleaner-mcp"
+version = "0.1.0"
+description = "MCP server that finds duplicate, large, unused files, old projects and empty folders, and deletes them safely"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "mcp[cli]>=1.9,<2",      # FastMCP lives in mcp 1.x (renamed in 2.x)
+    "pydantic>=2.5",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23"]
+
+[project.scripts]
+smart-cleaner = "smart_cleaner.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/smart_cleaner"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
