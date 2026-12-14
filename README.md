@@ -48,8 +48,8 @@ The token is single-use, expires after 10 minutes, and only matches the exact li
 ## Setup
 
 ```bash
-git clone https://github.com/<you>/smart-cleaner-mcp.git
-cd smart-cleaner-mcp
+git clone https://github.com/michalweingarten/Smart-Cleaner-Mcp--Prakticode3.git
+cd Smart-Cleaner-Mcp--Prakticode3
 python -m venv venv
 venv\Scripts\activate            # macOS/Linux: source venv/bin/activate
 pip install -e ".[dev]"
